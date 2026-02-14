@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Queen Siya</title>
+    <style>
+        body {
+            background-color: #fff0f3;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            color: #d00000;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30 margin-top: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px;
+        }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        p { font-size: 1.2em; line-height: 1.6; color: #555; }
+        .highlight { color: #ff4d6d; font-weight: bold; }
+        .heart { font-size: 50px; color: #ff4d6d; }
+        
+        .quiz-section {
+            margin-top: 30px;
+            padding: 20px;
+            border-top: 2px dashed #ffb3c1;
+        }
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin: 10px;
+        }
+        #yesBtn { background-color: #ff4d6d; color: white; }
+        #noBtn { background-color: #ccc; color: white; position: relative; }
+        
+        #message {
+            display: none;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #ff4d6d;
+            font-size: 1.5em;
+            animation: fadeIn 1s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>I'm Sorry, Siya!</h1>
+    
+    <p>Meri sabse khoobsurat Siya, main jaanta hoon tum mujhse gussa ho aur tumhara trust thoda hila hai. Par sach toh ye hai ki <span class="highlight">is duniya mein tumhare ilawa mera aur koi nahi hai.</span></p>
+    
+    <p>Hamara <span class="highlight">5 saal ka rishta</span> hone wala hai is <strong>6 April</strong> ko. Ye saal mere liye sab kuch hain kyunki inme tum sath thi. Tumhare bina Sumit adhura hai.</p>
+    
+    <p>Please mujhe maaf kardo, main wada karta hoon sab thik kar dunga. You are the most beautiful person I know, inside and out. ✨</p>
+
+    <div class="quiz-section">
+        <h3>Ek chota sa sawal...</h3>
+        <p>Kya tum abhi bhi Sumit se thoda sa bhi pyar karti ho?</p>
+        
+        <button id="yesBtn" class="btn" onclick="sayYes()">Haan, Bohot!</button>
+        <button id="noBtn" class="btn" onmouseover="moveButton()">Nahi</button>
+        
+        <div id="message">I Knew It! ❤️ Love you forever, Siya! Pack your bags, 6 April ko celebration pakka! 🌹</div>
+    </div>
+</div>
+
+<script>
+    function moveButton() {
+        var x = Math.random() * (window.innerWidth - 100);
+        var y = Math.random() * (window.innerHeight - 100);
+        var btn = document.getElementById('noBtn');
+        btn.style.position = 'fixed';
+        btn.style.left = x + 'px';
+        btn.style.top = y + 'px';
+    }
+
+    function sayYes() {
+        document.getElementById('message').style.display = 'block';
+        document.getElementById('noBtn').style.display = 'none';
+        document.getElementById('yesBtn').style.display = 'none';
+        confetti();
+    }
+</script>
+
+</body>
+</html>
